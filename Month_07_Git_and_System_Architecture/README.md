@@ -19,6 +19,11 @@
   - ร่างแผนผังการเดินสายสัญญาณและการไหลของระบบควบคุมไฟฟ้าต่ำ (Control Signals Layout)
   - จัดสัมมนาตกลงอินเตอร์เฟสความเชื่อมโยงกับทีมพัฒนาบอร์ด VCU
 
+## 💻 ตัวอย่างซอร์สโค้ดและตัวอย่างในโปรเจกต์ (Source Code & References)
+* ตรวจสอบโครงร่างสัญญาข้อมูลในโฟลเดอร์: [data_contract_design](./data_contract_design)
+  - [data_contract_template.json](./data_contract_design/data_contract_template.json) - โครงสร้าง JSON ของสัญญาข้อมูล
+  - [data_contract_test.py](./data_contract_design/data_contract_test.py) - สคริปต์ไพธอนสาธิตการแปลงข้อมูลเป็นระดับบิต (Struct Packaging)
+
 ## 🔍 คำสำคัญสำหรับศึกษาค้นคว้าต่อ (Keywords)
 `System Integration Architecture`, `Data Contract Schema`, `Git Conflicts Resolution`, `Binary Serialization Struct`
 

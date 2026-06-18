@@ -16,6 +16,10 @@
   - ตรวจสอบระบบรีเซ็ตตัวเองและเปิดการทำงานของ Watchdog Timer
   - จำลองสภาวะโค้ดค้าง (Hang/Infinite Loop) เพื่อดูว่า ESP32 สามารถรีบูตตัวเองกลับมาทำงานสเตจหลักและสั่งตัดระบบไฟฟ้าได้อย่างปลอดภัยหรือไม่
 
+## 💻 ตัวอย่างซอร์สโค้ดและตัวอย่างในโปรเจกต์ (Source Code & References)
+* ตรวจสอบเครื่องมือไล่วิเคราะห์หน่วยความจำในโฟลเดอร์: [memory_leak_check](./memory_leak_check)
+  - [leak_checker.py](./memory_leak_check/leak_checker.py) - สคริปต์สแกนค่าข้อความหน่วยความจำคงเหลือเพื่อตรวจจับการรั่วไหล (Memory Leak Parser)
+
 ## 🔍 คำสำคัญสำหรับศึกษาค้นคว้าต่อ (Keywords)
 `ESP32 Memory Leak detection`, `Watchdog Timer verification`, `Long-run reliability test`, `Software runtime exceptions`
 

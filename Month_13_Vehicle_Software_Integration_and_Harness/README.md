@@ -17,9 +17,13 @@
   - ตรวจเช็กกราวด์ไฟฟ้าต่ำและกราวด์ไฟฟ้าแรงสูงเชื่อมถึงกันที่จุดเดียวตามความเหมาะสมเพื่อไม่ให้สัญญาณรบกวนกัน
   - ดีบั๊กเปิดไฟเข้าระบบเพื่อเช็กว่า VCU ไม่รีเซ็ตตัวเองเมื่อมีการทริกจ่ายสัญญาณขับมอเตอร์
 
+## 💻 ตัวอย่างซอร์สโค้ดและตัวอย่างในโปรเจกต์ (Source Code & References)
+* ตรวจสอบคู่มือเช็คสิสต์การต่อสายไฟในโฟลเดอร์: [harness_layout](./harness_layout)
+  - [harness_checklist.txt](./harness_layout/harness_checklist.txt) - รายการตรวจสอบความเรียบร้อยของชุดสายไฟและจุดต่อเชื่อมบนรถคันจริง
+
 ## 🔍 คำสำคัญสำหรับศึกษาค้นคว้าต่อ (Keywords)
 `Cable harness routing`, `Ground loop prevention`, `EMI in electric vehicle cabling`, `Twisted-pair noise mitigation`
 
-## 🛠️ อั่งอิงและแหล่งศึกษาเพิ่มเติม (Resources)
+## 🛠️ อ้างอิงและแหล่งศึกษาเพิ่มเติม (Resources)
 - [Electrical Harness Standards](https://www.ipc.org/)
 

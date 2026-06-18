@@ -16,6 +16,10 @@
   - ประกอบชุดอุปกรณ์บอร์ดทดสอบ HIL ลงแผงทดลองบนโต๊ะแล็บ
   - ต่อสายสัญญาณเชื่อมพอร์ต HIL เข้ากับขารับสัญญาณของบอร์ด VCU หลักอย่างเป็นระบบ
 
+## 💻 ตัวอย่างซอร์สโค้ดและตัวอย่างในโปรเจกต์ (Source Code & References)
+* ตรวจสอบตัวอย่างระบบจำลองในโฟลเดอร์: [hil_simulator](./hil_simulator)
+  - [hil_pulse_gen.py](./hil_simulator/hil_pulse_gen.py) - สคริปต์จำลองการสร้างคลื่นความถี่พัลส์ความเร็วและแรงดันคันเร่งไฟฟ้าแบบคู่
+
 ## 🔍 คำสำคัญสำหรับศึกษาค้นคว้าต่อ (Keywords)
 `Hardware-in-the-Loop simulator`, `Dual channel ADC throttle simulation`, `Speed sensor pulse generator`, `Signal generator testing`
 

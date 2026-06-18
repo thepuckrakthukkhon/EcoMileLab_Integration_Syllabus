@@ -16,6 +16,10 @@
   - มอนิเตอร์หน้าจอ Dashboard ในเต็นท์พิทเพื่อหาอัตรา Packet Loss (สัดส่วนข้อมูลที่สูญหายจากการส่งวิทยุระยะไกล)
   - ค้นหาระดับความแรงสัญญาณและปรับแต่งตำแหน่งขั้วเสาอากาศบนตัวรถแข่ง
 
+## 💻 ตัวอย่างซอร์สโค้ดและตัวอย่างในโปรเจกต์ (Source Code & References)
+* ตรวจสอบตัวคำนวณในโฟลเดอร์: [packet_loss_tracker](./packet_loss_tracker)
+  - [packet_loss_calc.py](./packet_loss_tracker/packet_loss_calc.py) - สคริปต์ไพธอนวิเคราะห์วิทยุและคำนวณอัตราความสูญหายของข้อมูล (Packet Loss)
+
 ## 🔍 คำสำคัญสำหรับศึกษาค้นคว้าต่อ (Keywords)
 `Field trial reliability`, `LoRa Packet Loss analysis`, `Vibration testing electronics`, `RF Antenna Placement`
 

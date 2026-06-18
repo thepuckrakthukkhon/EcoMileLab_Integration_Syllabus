@@ -16,6 +16,10 @@
   - คำนวณผลรวมเช็คซัม (Checksum SHA-256) ของไฟล์เฟิร์มแวร์ .bin หลังคอมไพล์สำเร็จ
   - จัดเก็บคีย์ผลรวมตรวจสอบสำหรับนำไปยื่นแสดงกับวิศวกรผู้คุมกฎในวันตรวจเทคนิคจริง
 
+## 💻 ตัวอย่างซอร์สโค้ดและตัวอย่างในโปรเจกต์ (Source Code & References)
+* ตรวจสอบสคริปต์คำนวณความปลอดภัยในโฟลเดอร์: [checksum_gen](./checksum_gen)
+  - [generate_checksum.py](./checksum_gen/generate_checksum.py) - สคริปต์สกัดค่าผลรวม (Checksum Utility) แบบ SHA-256 ป้องกันซอฟต์แวร์เสียหาย
+
 ## 🔍 คำสำคัญสำหรับศึกษาค้นคว้าต่อ (Keywords)
 `Git release tagging`, `Firmware checksum security`, `SHA-256 verification`, `Code freezing process`
 

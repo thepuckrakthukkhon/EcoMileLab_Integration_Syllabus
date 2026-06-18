@@ -16,6 +16,10 @@
   - ปล่อยสัญญาณพัลส์จำลองความถี่ต่างๆ ตั้งแต่รอบช้าไปรอบเร็วสุด
   - ตรวจสอบอัลกอริทึมคำนวณรอบความเร็ว (RPM/Speed) และแก้ไขความหน่วงหรือสัญญาณแกว่งทางซอฟต์แวร์
 
+## 💻 ตัวอย่างซอร์สโค้ดและตัวอย่างในโปรเจกต์ (Source Code & References)
+* ตรวจสอบตัวทดสอบตรรกะในโฟลเดอร์: [integration_tests](./integration_tests)
+  - [test_throttle_agreement.py](./integration_tests/test_throttle_agreement.py) - โค้ดตรวจสอบและทดสอบระบบ Safe-mode เมื่อสัญญาณคันเร่งสองข้างขัดแย้งกันเกินกำหนด
+
 ## 🔍 คำสำคัญสำหรับศึกษาค้นคว้าต่อ (Keywords)
 `ADC Signal Calibration`, `Frequency to RPM software calculation`, `Integration testing on HIL`
 

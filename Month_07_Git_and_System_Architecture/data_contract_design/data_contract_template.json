@@ -1,0 +1,45 @@
+{
+  "version": "1.0.0",
+  "device_id": "VCU-ESP32-01",
+  "fields": [
+    {
+      "name": "timestamp_ms",
+      "type": "uint32",
+      "bytes": 4,
+      "description": "System millisecond counter"
+    },
+    {
+      "name": "speed_kmh",
+      "type": "uint16",
+      "bytes": 2,
+      "scale": 0.01,
+      "description": "Vehicle speed, scale 0.01 for decimal"
+    },
+    {
+      "name": "battery_voltage_v",
+      "type": "uint16",
+      "bytes": 2,
+      "scale": 0.01,
+      "description": "Main accumulator voltage"
+    },
+    {
+      "name": "motor_current_a",
+      "type": "int16",
+      "bytes": 2,
+      "scale": 0.1,
+      "description": "Phase current to motor"
+    },
+    {
+      "name": "motor_temp_c",
+      "type": "int8",
+      "bytes": 1,
+      "description": "Motor temperature in Celsius"
+    },
+    {
+      "name": "failsafe_status",
+      "type": "uint8",
+      "bytes": 1,
+      "description": "Bitwise status flags (bit 0: E-Stop, bit 1: BMS fault)"
+    }
+  ]
+}

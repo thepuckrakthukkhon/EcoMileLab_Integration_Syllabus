@@ -16,6 +16,10 @@
   - คำนวณหาพลังงานไฟฟ้ารายรอบ (Current * Voltage * time) หารด้วยระยะทางจริง
   - ปรับปรุงการส่งรายงาน Wh/km ผ่าน LoRa และตรวจสอบตัวเลขบนจอเปรียบเทียบกับเครื่องจับเวลาพิท
 
+## 💻 ตัวอย่างซอร์สโค้ดและตัวอย่างในโปรเจกต์ (Source Code & References)
+* ตรวจสอบโปรแกรมจำลองความร้อนในโฟลเดอร์: [derating_sim](./derating_sim)
+  - [thermal_derating_model.py](./derating_sim/thermal_derating_model.py) - แบบจำลองการคำนวณระดับกระแสลดหลั่นเมื่อเครื่องยนต์/มอเตอร์สะสมความร้อน
+
 ## 🔍 คำสำคัญสำหรับศึกษาค้นคว้าต่อ (Keywords)
 `Thermal derating algorithm`, `Energy efficiency metric Wh/km`, `Current limiting control loop`
 

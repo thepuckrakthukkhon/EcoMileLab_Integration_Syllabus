@@ -16,6 +16,10 @@
   - ตรวจวัดการทำงานของ VCU ในการเปิดรีเลย์ Pre-charge ก่อน แล้วเว้นจังหวะ 1-2 วินาทีให้ประจุเต็ม จึงสั่งประกบคอนแทกเตอร์หลัก
   - ใช้มัลติมิเตอร์วัดแรงดันปลายทางเพื่อให้แน่ใจว่าได้ 48V เต็มและหน้าสัมผัสไม่มีประกายไฟแลบ
 
+## 💻 ตัวอย่างซอร์สโค้ดและตัวอย่างในโปรเจกต์ (Source Code & References)
+* ตรวจสอบแผนผังตรรกะควบคุมในโฟลเดอร์: [contactor_logic](./contactor_logic)
+  - [contactor_fsm.md](./contactor_logic/contactor_fsm.md) - สเตตแมชชีนออกแบบการสลับสถานะของตัวต้านทานพรีชาร์จและคอนแทกเตอร์กำลังหลัก
+
 ## 🔍 คำสำคัญสำหรับศึกษาค้นคว้าต่อ (Keywords)
 `Pre-charge circuit logic`, `Optocoupler relay driver`, `High voltage contactor control`, `ESP32 transistor switch`
 

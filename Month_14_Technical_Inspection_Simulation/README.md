@@ -16,6 +16,10 @@
   - จำลองความล้มเหลวโดยส่งสัญญาณ BMS Fault สเตตัสเข้าไปใน VCU
   - ยืนยันว่าระบบ VCU ทำการปลดปล่อยรีเลย์และ Contactor หลักออกอย่างเป็นระบบโดยอัตโนมัติ
 
+## 💻 ตัวอย่างซอร์สโค้ดและตัวอย่างในโปรเจกต์ (Source Code & References)
+* ตรวจสอบแบบซ้อมการผ่านกติกาในโฟลเดอร์: [compliance_drill](./compliance_drill)
+  - [art37_57_compliance_log.md](./compliance_drill/art37_57_compliance_log.md) - บันทึกและเกณฑ์การทดสอบการตัดกระแสไฟฟ้าตามกฎข้อที่ 37 และ 57
+
 ## 🔍 คำสำคัญสำหรับศึกษาค้นคว้าต่อ (Keywords)
 `Shell Eco-marathon Scrutineering`, `Emergency Stop kill time`, `BMS safety shutdown`, `Fail-safe verification`
 

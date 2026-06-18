@@ -1,0 +1,13 @@
+Pin Name,ESP32 GPIO,Function,Dir,Signal Type,Protection Circuit,Status
+VDD_3V3,3.3V,Power,Out,Power,None,Verified
+GND,GND,Ground,-,Ground,None,Verified
+ADC1_CH0,GPIO36,Throttle Channel A,In,Analog (0-3.3V),RC Low-Pass Filter,Reviewed
+ADC1_CH3,GPIO39,Throttle Channel B,In,Analog (0-3.3V),RC Low-Pass Filter,Reviewed
+I2C_SDA,GPIO21,Sensors I2C SDA,I/O,Digital,4.7k Pull-up,Reviewed
+I2C_SCL,GPIO22,Sensors I2C SCL,Out,Digital,4.7k Pull-up,Reviewed
+SPI_MISO,GPIO19,LoRa MISO,In,Digital,None,Reviewed
+SPI_MOSI,GPIO23,LoRa MOSI,Out,Digital,None,Reviewed
+SPI_SCK,GPIO18,LoRa SCK,Out,Digital,None,Reviewed
+SPI_CS,GPIO5,LoRa CS,Out,Digital,None,Reviewed
+GPIO_CONTACTOR,GPIO12,Contactor Trigger,Out,Digital (Active-High),Optocoupler isolation,Reviewed
+GPIO_ESTOP_STATE,GPIO14,E-Stop Sense,In,Digital (Active-Low),Hardware Debounce + Opto,Reviewed

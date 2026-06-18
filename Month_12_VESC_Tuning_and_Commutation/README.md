@@ -17,6 +17,10 @@
   - เขียนสคริปต์บน VCU เพื่อสั่งส่งค่าความต้องการแรงบิด/ความเร็วผ่านพอร์ต CAN หรือ UART สู่ VESC
   - ตรวจจับความถูกต้องของการหมุนกลับทิศทาง (Commutation Direction) และการอ่านข้อมูลสเตตัสความร้อน กระแสไฟย้อนกลับ
 
+## 💻 ตัวอย่างซอร์สโค้ดและตัวอย่างในโปรเจกต์ (Source Code & References)
+* ตรวจสอบค่าคอนฟิกตัวควบคุมความชิ้นในโฟลเดอร์: [vesc_tuning](./vesc_tuning)
+  - [vesc_config_template.xml](./vesc_tuning/vesc_config_template.xml) - ไฟล์ตัวอย่างพารามิเตอร์ตั้งต้นสำหรับอัปโหลดเข้าตัว VESC ผ่าน VESC Tool
+
 ## 🔍 คำสำคัญสำหรับศึกษาค้นคว้าต่อ (Keywords)
 `VESC Tool configuration`, `Field Oriented Control tuning`, `CAN bus VESC communication`, `Motor commutation test`
 

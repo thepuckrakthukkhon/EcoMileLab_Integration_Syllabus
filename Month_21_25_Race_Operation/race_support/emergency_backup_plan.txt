@@ -1,0 +1,5 @@
+EcoMileLab Integration Team Pit emergency backup plan:
+- VCU hardware issues: Keep 3 replacement VCUs fully pre-flashed with checksum-verified v1.0.
+- VESC issues: Carry pre-tested VESC unit with identical configurations loaded.
+- LoRa network failures: Have backup USB serial cable for direct wired logging in paddock.
+- Multi-meter, solder iron, and electrical tape must be kept at the pit bench.

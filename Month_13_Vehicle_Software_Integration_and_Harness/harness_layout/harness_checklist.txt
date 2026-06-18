@@ -1,0 +1,7 @@
+EcoMileLab Wiring Harness Quality Checklist:
+[ ] 1. Power lines (48V) and signal lines (3.3V/5V) are routed separately with at least 5cm distance.
+[ ] 2. Shielded twisted-pair wires are used for CAN-bus and I2C lines.
+[ ] 3. Shield drain wires are connected to the main chassis ground point ONLY.
+[ ] 4. Connectors have strain reliefs and are heat-shrunk for moisture resistance.
+[ ] 5. High-current lines (battery, VESC, motor) use appropriate gauge wires (at least 10 AWG).
+[ ] 6. Control cables are tied securely and do not contact moving mechanical linkages.

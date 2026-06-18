@@ -17,6 +17,11 @@
   - ตรวจสอบแนวทางการเดินสายสัญญาณให้ขนานกับสายกราวด์เพื่อลด Noise กวนสัญญาณเซนเซอร์
   - ออกแบบวงจรขจัดสัญญาณกระเพื่อมเบื้องต้น (Hardware Low-pass RC Filter) บนช่องสัญญาณ ADC
 
+## 💻 ตัวอย่างซอร์สโค้ดและตัวอย่างในโปรเจกต์ (Source Code & References)
+* ตรวจสอบคู่มือและตารางขาพินในโฟลเดอร์: [pinout_verification](./pinout_verification)
+  - [vcu_pin_mapping.csv](./pinout_verification/vcu_pin_mapping.csv) - ตารางแสดงขาและหน้าที่การทำงานของบอร์ด VCU ESP32
+  - [signal_integrity_guide.md](./pinout_verification/signal_integrity_guide.md) - คู่มือลดสัญญาณกวนและวางกราวด์อย่างปลอดภัย
+
 ## 🔍 คำสำคัญสำหรับศึกษาค้นคว้าต่อ (Keywords)
 `ESP32 strapping pins`, `PCB Signal Integrity VCU`, `EMI Shielding guidelines`, `Low-pass RC filter design`
 

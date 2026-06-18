@@ -15,6 +15,10 @@
 * **สัปดาห์ที่ 3-4: Real-time Signal Validation**
   - ตรวจจับความแม่นยำและการรบกวนของตัวตรวจจับรอบความเร็วล้อในสนามจำลองและปรับค่าคงที่กรองฝุ่นสัญญาณกวน (Software Debounce Filter)
 
+## 💻 ตัวอย่างซอร์สโค้ดและตัวอย่างในโปรเจกต์ (Source Code & References)
+* ตรวจสอบชุดคำสั่งคอนโซลดีบั๊กในโฟลเดอร์: [calibration_tool](./calibration_tool)
+  - [vcu_calibrator.py](./calibration_tool/vcu_calibrator.py) - สคริปต์สอบเทียบค่า ADC ของคันเร่งแบบ CLI เพื่อบันทึกพารามิเตอร์ชั่วคราว
+
 ## 🔍 คำสำคัญสำหรับศึกษาค้นคว้าต่อ (Keywords)
 `Diagnostic CLI Engine`, `Software debounce logic`, `Throttle calibration curve`, `System parameter tuning`
 

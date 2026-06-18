@@ -16,6 +16,10 @@
   - ยิงสเตตัสความเร็วและปริมาณการสิ้นเปลืองสะสม เพื่อประเมินเวลาสิ้นสุดแต่ละรอบ
   - ปรับการแสดงผลแผงหน้าปัดหรือการแจ้งเตือนคนขับให้เหมาะสมและไม่รบกวนสมาธิขณะเลี้ยว
 
+## 💻 ตัวอย่างซอร์สโค้ดและตัวอย่างในโปรเจกต์ (Source Code & References)
+* ตรวจสอบสมการคำนวณระยะปล่อยไหลในโฟลเดอร์: [coasting_calc](./coasting_calc)
+  - [coasting_advisor.py](./coasting_calc/coasting_advisor.py) - สคริปต์ประเมินความเร็วและระยะห่างจุดทางโค้งเพื่อแนะนำสเตตัสหน่วงความเร็ว (Coasting Advising)
+
 ## 🔍 คำสำคัญสำหรับศึกษาค้นคว้าต่อ (Keywords)
 `Driver Coaching UI`, `Coasting efficiency strategy`, `HMI design in race cars`, `Telemetry visual feedbacks`
 

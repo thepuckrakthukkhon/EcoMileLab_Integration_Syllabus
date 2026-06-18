@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VESC_Settings>
+    <Motor_Limits>
+        <l_current_max>40.0</l_current_max>
+        <l_current_min>-20.0</l_current_min>
+        <l_in_current_max>20.0</l_in_current_max>
+        <l_abs_current_max>80.0</l_abs_current_max>
+    </Motor_Limits>
+    <FOC_Parameters>
+        <foc_motor_r>0.045</foc_motor_r>
+        <foc_motor_l>0.00012</foc_motor_l>
+        <foc_motor_flux_linkage>0.0075</foc_motor_flux_linkage>
+    </FOC_Parameters>
+</VESC_Settings>

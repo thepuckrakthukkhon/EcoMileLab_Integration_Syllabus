@@ -16,6 +16,10 @@
   - นำรถเข้าด่าน Scrutineering จริง ดีบั๊กไฟร์วอลล์ สภาพอากาศร้อนจัด และความปลอดภัย
   - แก้ไขปัญหาขัดข้องภาคสนามเฉพาะหน้า ปรับตั้งพารามิเตอร์คันเร่งตามระดับความลาดเอียงสนามแข่งจริง
 
+## 💻 ตัวอย่างซอร์สโค้ดและตัวอย่างในโปรเจกต์ (Source Code & References)
+* ตรวจสอบคู่มือและแผนสำรองในโฟลเดอร์: [race_support](./race_support)
+  - [emergency_backup_plan.txt](./race_support/emergency_backup_plan.txt) - คู่มือกู้ชีพและแผนการเตรียมอุปกรณ์สำรองหน้าสนามวันแข่งขันจริง
+
 ## 🔍 คำสำคัญสำหรับศึกษาค้นคว้าต่อ (Keywords)
 `Race track operation support`, `Hardware redundancy setup`, `On-site debugging techniques`, `Critical failure recovery`
 
